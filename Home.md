@@ -57,9 +57,6 @@ Version 2.3.3 was released on 28.7.2009. This long-awaited release includes nume
 
 Version 2.3.2 was released on 8.1.2009. Apart from some traditional bugfixes and locales, a new functionality is introduced - the ability to mark foregin keys between existing table fields!
 
-## Google Code
-
-The project was recently moved to Google Code hosting, which (amongst many other things) introduces Subversion hosting. Enjoy! (The old website, http://ondras.zarovi.cz/sql/, will still exist for some time.)
 
 ## 2.0 is here
 
