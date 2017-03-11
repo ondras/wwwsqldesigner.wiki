@@ -4,13 +4,13 @@ After few months I'm happy to announce that new version of SQL WWW Developer is 
 
 Process of integration into web2py is following:
 
-1. Download web2py and unpack
+1. Download [web2py](http://web2py.com/init/default/download) and unpack
 
 2. create application named designer for example (no hard-coding of names needed anymore)
 
 3. change dir to <application_name>/static/
 
-4. Download and unpack wwwsqldesigner-x.x.x.zip and rename folder to designer (  that is needed if you don't want to change default.py code)
+4. Download and unpack [wwwsqldesigner-x.x.x.zip](https://github.com/ondras/wwwsqldesigner/archive/master.zip) and rename folder to designer (  that is needed if you don't want to change default.py code)
 
 5. cd designer/js/ and edit it so it looks like this snipper bellow
 
