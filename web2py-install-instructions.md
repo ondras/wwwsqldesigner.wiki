@@ -15,7 +15,10 @@ Process of integration into web2py is following:
 5. cd designer/js/ and edit it so it looks like this snipper bellow
 
  ```
- var CONFIG = { AVAILABLE_DBS:["mysql","sqlite","web2py","mssql","postgresql"], DEFAULT_DB:"web2py",
+ var CONFIG = { 
+
+ AVAILABLE_DBS:["mysql","sqlite","web2py","mssql","postgresql"], 
+ DEFAULT_DB:"web2py",
 
  AVAILABLE_LOCALES:["en","fr","de","cs","pl","pt_BR","es", "ru","eo"],
  DEFAULT_LOCALE:"en",
