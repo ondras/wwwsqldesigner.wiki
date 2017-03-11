@@ -10,6 +10,7 @@ Process of integration into web2py is following:
 4. Download and unpack wwwsqldesigner-x.x.x.zip and rename folder to designer (  that is needed if you don't want to change default.py code)
 5. cd designer/js/ and edit it so it looks like this snipper bellow
 ---------------------------------------------------------------------------------------------------------
+`
 var CONFIG = {
     AVAILABLE_DBS:["mysql","sqlite","web2py","mssql","postgresql"],
     DEFAULT_DB:"web2py",
@@ -26,6 +27,7 @@ var CONFIG = {
     STATIC_PATH: "",
     XHR_PATH: "../../default/"
 }
+`
 ---------------------------------------------------------------------------------------------------------
 
 7. edit ( from web gui or from console ) models/db.py and add table definition:
