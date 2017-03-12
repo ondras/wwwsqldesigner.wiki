@@ -1,6 +1,6 @@
 Hello community,
 
-After few months I'm happy to announce that new version of SQL WWW Developer is possible to integrate into web2py without need to patch web2py nor www sql designer code.
+After few months I'm happy to announce that the new version of SQL WWW Developer is possible to integrate into web2py without the need to patch web2py nor www sql designer code.
 
 Process of integration into web2py is following:
 
